@@ -24,3 +24,13 @@ Welcome to the 2018 version of the Outliers' "Getting Started" tutorial!
 * * * Potentiometers
 * * * Encoders
 * * * IR Distance Sensors
+* * Pneumatics
+* * * Compressor
+* * * Solenoids
+* * * Shifting
+* * * Auto-Shifting
+* * Autonomous
+* * * Position switch
+* * * Reading gamedata
+* * * Simple one-side routine
+* * * Either-side routine
